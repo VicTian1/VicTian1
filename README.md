@@ -4,7 +4,7 @@ I build full-stack, systems, and data projects with Java, Spring Boot, React, Ja
 
 ## Featured Projects
 
-### [Multi-Task Board](https://multi-task-board-frontend.vercel.app)
+### [Multi-Task Board](https://github.com/VicTian1/multi-task-board-frontend)
 
 A deployed full-stack task management application built with React, Spring Boot, and MySQL. It features JWT authentication, user-scoped authorization, persistent drag-and-drop workflows, search, labels, due dates, validation, and OpenAPI documentation.
 
