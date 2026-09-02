@@ -12,11 +12,11 @@ A deployed full-stack task management application built with React, Spring Boot,
 
 ### [Build Your Own World: Procedural Dungeon Pursuit Game](https://github.com/VicTian1/byow-procedural-dungeon-showcase)
 
-A connected software stack spanning four Nand2Tetris projects: the Hack assembler, VM translator, Jack compiler, and Jack OS. Together, they form a complete translation and runtime pipeline from high-level Jack programs to Hack machine code.
+A deterministic Java exploration game featuring component-based procedural generation, topology-aware route improvement, graph-based risk analysis, A* ghost pursuit, save/load persistence, and automated regression tests.
 
 ### [Nand2Tetris Software Stack](https://github.com/VicTian1/nand2tetris-software-stack-showcase)
 
-A public showcase documenting four connected projects: the Hack assembler, VM translator, Jack compiler, and Jack OS. Together, they form a complete translation and runtime pipeline from high-level Jack programs to Hack machine code.
+A connected software stack spanning four Nand2Tetris projects: the Hack assembler, VM translator, Jack compiler, and Jack OS. Together, they form a complete translation and runtime pipeline from high-level Jack programs to Hack machine code.
 
 ### [World Bank Life Expectancy Analysis](https://github.com/VicTian1/world-bank-life-expectancy-analysis)
 
