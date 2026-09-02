@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Yu Tian
 
-<!--
-**VicTian1/VicTian1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build full-stack, systems, and data projects with Java, Spring Boot, React, JavaScript, and Python. I am currently strengthening my foundations in software engineering, data structures and algorithms, and computer systems as I prepare for graduate study in computer science.
 
-Here are some ideas to get you started:
+## Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Multi-Task Board](https://multi-task-board-frontend.vercel.app)
+
+A deployed full-stack task management application built with React, Spring Boot, and MySQL. It features JWT authentication, user-scoped authorization, persistent drag-and-drop workflows, search, labels, due dates, validation, and OpenAPI documentation.
+
+[Live Demo](https://multi-task-board-frontend.vercel.app) · [Frontend Repository](https://github.com/VicTian1/multi-task-board-frontend) · [Backend Repository](https://github.com/VicTian1/multi-task-board-backend-portfolio)
+
+### [Build Your Own World: Procedural Dungeon Pursuit Game](https://github.com/VicTian1/byow-procedural-dungeon-showcase)
+
+A deterministic Java exploration game featuring component-based procedural generation, topology-aware route improvement, graph-based risk analysis, A* ghost pursuit, save/load persistence, and automated regression tests.
+
+### [Nand2Tetris Software Stack](https://github.com/VicTian1/nand2tetris-software-stack-showcase)
+
+A public showcase documenting four connected projects: the Hack assembler, VM translator, Jack compiler, and Jack OS. Together, they form a complete translation and runtime pipeline from high-level Jack programs to Hack machine code.
+
+### [World Bank Life Expectancy Analysis](https://github.com/VicTian1/world-bank-life-expectancy-analysis)
+
+A Python ETL and exploratory analysis pipeline for World Bank life expectancy data, using SQLite, pandas, Matplotlib, and Plotly for data cleaning, transformation, analysis, and visualization.
+
+## Technology
+
+- **Languages:** Java, JavaScript, Python, SQL, Jack
+- **Frameworks and libraries:** Spring Boot, Spring Security, React, JPA, pandas, Matplotlib, Plotly
+- **Data and APIs:** MySQL, SQLite, REST APIs, OpenAPI
+- **Tools:** Git, Maven, Docker, Vite, JUnit
+
+## Current Focus
+
+- Building reliable full-stack applications
+- Strengthening data structures, algorithms, and graph fundamentals
+- Deepening my understanding of compilers and computer systems
