@@ -6,10 +6,11 @@ I build full-stack, systems, and data projects with Java, Spring Boot, React, Ja
 
 ### [Multi-Task Board](https://github.com/VicTian1/multi-task-board-frontend)
 
-A deployed full-stack task management application built with React, Spring Boot, and MySQL. It features JWT authentication, user-scoped authorization, persistent drag-and-drop workflows, search, labels, due dates, validation, and OpenAPI documentation.
+I developed and deployed a full-stack task management application with React, Spring Boot, and MySQL. It features JWT authentication, user-scoped authorization, persistent drag-and-drop workflows, search, labels, due dates, validation, and OpenAPI documentation.
 
-[Live Demo](https://multi-task-board-frontend.vercel.app) · [Frontend Repository](https://github.com/VicTian1/multi-task-board-frontend) · [Backend Repository](https://github.com/VicTian1/multi-task-board-backend-portfolio)
-> **Demo note:** The hosted backend may require a brief cold start after inactivity.
+[Frontend Repository](https://github.com/VicTian1/multi-task-board-frontend) · [Backend Repository](https://github.com/VicTian1/multi-task-board-backend-portfolio)
+
+> **Demo status:** The live demo is currently unavailable because Aiven retired its free MySQL tier. Screenshots and a drag-and-drop GIF are available in the frontend repository.
 ### [Build Your Own World: Procedural Dungeon Pursuit Game](https://github.com/VicTian1/byow-procedural-dungeon-showcase)
 
 A deterministic Java exploration game featuring component-based procedural generation, topology-aware route improvement, graph-based risk analysis, A* ghost pursuit, save/load persistence, and automated regression tests.
