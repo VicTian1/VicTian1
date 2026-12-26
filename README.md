@@ -10,7 +10,7 @@ I developed and deployed a full-stack task management application with React, Sp
 
 [Frontend Repository](https://github.com/VicTian1/multi-task-board-frontend) · [Backend Repository](https://github.com/VicTian1/multi-task-board-backend-portfolio)
 
-> **Demo status:** The live demo is currently unavailable because Aiven retired its free MySQL tier. Screenshots and a drag-and-drop GIF are available in the frontend repository.
+> **Demo status:** The live demo is currently unavailable because Aiven retired its free MySQL tier on December 21, 2026. Screenshots and a drag-and-drop GIF are available in the frontend repository.
 ### [Build Your Own World: Procedural Dungeon Pursuit Game](https://github.com/VicTian1/byow-procedural-dungeon-showcase)
 
 A deterministic Java exploration game featuring component-based procedural generation, topology-aware route improvement, graph-based risk analysis, A* ghost pursuit, save/load persistence, and automated regression tests.
